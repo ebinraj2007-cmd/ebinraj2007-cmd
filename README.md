@@ -1,82 +1,44 @@
-<!-- ebinraj2007-cmd/ebinraj2007-cmd · Profile README -->
-<!-- All animation is self-hosted in /assets — nothing depends on an outside service. -->
+<!-- Every picture is drawn for this page and kept in /assets, so nothing depends on an outside service. -->
 
-<img width="100%" src="assets/banner.svg" alt="Ebin Raj — Full-Stack & AI Builder, Sharjah UAE" />
+<a href="https://ebinraj.me"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/headline-phone-still-dark.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/headline-phone-still-light.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/headline-still-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/headline-still-light.svg"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/headline-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/headline-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/headline-dark.svg"><img src="assets/headline-light.svg" width="100%" alt="I build the website. Then I get it found. I’m Ebin Raj. I make websites and apps for UAE businesses, set them up on Google and make their Reels."></picture></a>
 
-<img width="100%" src="assets/marquee.svg" alt="I build AI tools · I ship them too · Not just demos" />
+<p><a href="https://ebinraj.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/go-portfolio-dark.svg"><img src="assets/go-portfolio-light.svg" width="116" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/ebinraj2007"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/go-linkedin-dark.svg"><img src="assets/go-linkedin-light.svg" width="101" alt="LinkedIn"></picture></a><a href="mailto:ebinraj2007@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/go-email-dark.svg"><img src="assets/go-email-light.svg" width="104" alt="Email me"></picture></a></p>
 
-<div align="center">
+I study Information Systems Management at MAHE Dubai, and I learn by building things people use. A laptop repair shop in Bur Dubai and a yacht charter company use websites I made. My app SENTRY won the AI Automation Excellence Award at the WEL.X AI Accelerator 2026.
 
-<a href="https://ebinraj2007-cmd.github.io"><img src="https://img.shields.io/badge/Portfolio-0e0e0e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/ebinraj2007"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:ebinraj2007@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+**I’m looking for an AI or automation internship.** Write to me at ebinraj2007@gmail.com.
 
-</div>
+## Websites
 
-> *I build things that actually run, not just demos.*
+<p><a href="https://ebinraj.me/projects/naj.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/naj-dark.svg"><img src="assets/naj-light.svg" width="50%" alt="NAJ Computer Trading: laptop and MacBook repair in Bur Dubai"></picture></a><a href="https://ebinraj.me/projects/wavefest.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wavefest-dark.svg"><img src="assets/wavefest-light.svg" width="50%" alt="Wave Fest: private yacht charters in Dubai"></picture></a><a href="https://ebinraj.me/projects/stem.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stem-dark.svg"><img src="assets/stem-light.svg" width="50%" alt="Stem by Stem: an online flower shop"></picture></a><a href="https://ebinraj.me/projects/muneera.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/muneera-dark.svg"><img src="assets/muneera-light.svg" width="50%" alt="Muneera: a beauty center with online booking"></picture></a></p>
 
-I'm studying Information Systems Management, and I learn by building. Most of what I know came
-from shipping the projects below, breaking them, and fixing them. I made `SENTRY` at the
-Dubai Customs × University of Dubai hackathon, I'm Cisco-certified in **AI**, **Cybersecurity**
-and **IT**, and right now I'm building Keel — a CRM/ERP for UAE businesses you customise by
-conversation, and Netherd — a Go monitoring engine with a desktop app.
+- **[NAJ Computer Trading](https://najcomputer.ae)**, a client. 32 pages, a 3D laptop that opens as you scroll, and first in Google’s web results for “macbook repair meena bazaar bur dubai” (Google UAE, below the map, 29 Dec 2026). I also make their [Reels](https://www.instagram.com/najcomputeruae/).
+- **[Wave Fest](https://wavefest.vercel.app)**, a client. The home page changes with the time of day, and the owner can edit the site without a developer.
+- **[Stem by Stem](https://stem-by-stem.vercel.app)**, a demo. Type a feeling and it designs the bouquet, prices it and shows you a picture. English and Arabic.
+- **[Muneera](https://muneera-beauty-center.vercel.app)**, a demo. Pick a service and a time. The customer gets an email and the owner gets it on WhatsApp.
 
-**I'm looking for an AI / automation internship** — my inbox is always open.
+## Apps
 
-### `what I use`
+<p><a href="https://ebinraj.me/projects/checkin.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/checkin-dark.svg"><img src="assets/checkin-light.svg" width="50%" alt="Site Check-in: proof that a field worker was on site"></picture></a><a href="https://ebinraj.me/projects/barjeel.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/barjeel-dark.svg"><img src="assets/barjeel-light.svg" width="50%" alt="Barjeel: shows where a QR code really leads"></picture></a><a href="https://ebinraj.me/projects/sentry.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sentry-dark.svg"><img src="assets/sentry-light.svg" width="50%" alt="SENTRY: one risk score for each shipment"></picture></a><a href="https://ebinraj.me/projects/noordesk.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/noordesk-dark.svg"><img src="assets/noordesk-light.svg" width="50%" alt="NoorDesk: one inbox for customer messages in five languages"></picture></a></p>
 
-<div align="center">
+- **[Site Check-in](https://ebinraj.me/projects/checkin.html)** proves a field worker was really on site. The camera only opens inside the job’s GPS circle. My own product, in five languages.
+- **[Barjeel](https://ebinraj.me/barjeel/)** shows where a QR code really leads before anything opens. 20 checks on every code, no server, works offline. [Code](https://github.com/ebinraj2007-cmd/barjeel)
+- **[SENTRY](https://ebinraj.me/sentry/)** compares a cargo scan, the paperwork and a watchlist, and gives one score with the reasons. Built at the Dubai Customs and University of Dubai hackathon. [Code](https://github.com/ebinraj2007-cmd/sentry)
+- **[NoorDesk](https://github.com/ebinraj2007-cmd/noordesk)** sorts customer messages by urgency and drafts a reply in the customer’s own language, on your own computer.
+- **[AccessAudit](https://github.com/ebinraj2007-cmd/accessaudit)** finds people who left the company but can still log in.
+- **[NMS](https://github.com/ebinraj2007-cmd/nms-ai-monitoring)** tells you the date a disk will fill up, while there’s still time.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+I’m building two more: **[Keel](https://ebinraj.me/projects/keel.html)**, business software you change by typing what you want, and **[Netherd](https://ebinraj.me/projects/netherd.html)**, a network monitor that finds the cause before it alerts you.
 
-![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
-![SEO](https://img.shields.io/badge/SEO-4285F4?style=flat-square&logo=googlesearchconsole&logoColor=white)
+## What I use
 
-</div>
+**Websites and apps:** JavaScript, TypeScript, React, Next.js, Three.js, Tailwind CSS, Figma, WordPress<br>
+**Behind them:** Python, FastAPI, Go, Java, PostgreSQL, SQLite, Supabase, Stripe<br>
+**AI:** Claude API, Claude Code, Ollama, Cursor, Antigravity<br>
+**Running them:** Linux, Git, Docker, GitHub Actions, Prometheus, Grafana, Vercel
 
-### `things I've built`
+## Certificates
 
-| | |
-|---|---|
-| **🏗️ [Barjeel](https://github.com/ebinraj2007-cmd/barjeel)** · [live app](https://ebinraj2007-cmd.github.io/barjeel/)<br/><sub>Scammers here stick fake QR codes over the real ones on parking meters. Barjeel tells you where a code *actually* leads before anything opens — lookalike Cyrillic domains, punycode, typosquats, subdomain tricks. Also spots physical sticker overlays — `3/3` caught with `0` false alarms on a labelled photo set. `81 tests`, zero dependencies. Never talks to a server, so it works underground with no signal.</sub> | **🛡️ [SENTRY](https://github.com/ebinraj2007-cmd/sentry)** · [live demo](https://ebinraj2007-cmd.github.io/sentry/)<br/><sub>Scores cargo risk `0–100` from scanner images, customs data and watchlists. What took 20 minutes takes seconds. Built at the Dubai Customs × University of Dubai hackathon.</sub> |
-| **💬 [NoorDesk](https://github.com/ebinraj2007-cmd/noordesk)**<br/><sub>An AI front desk that reads a message in any of `5 languages`, works out the tone and urgency, and writes back in the customer's own language. Runs offline. Live updates over WebSocket with polling kept as a fallback — both paths in the codebase on purpose. `67 tests`, Dockerised.</sub> | **🔒 [AccessAudit](https://github.com/ebinraj2007-cmd/accessaudit)**<br/><sub>Finds the accounts people still have after they've left, and lets you shut them off in one click — with a full audit trail that survives a container being replaced. Dockerised, non-root.</sub> |
-| **📈 [NMS](https://github.com/ebinraj2007-cmd/nms-ai-monitoring)**<br/><sub>Network monitoring that heals itself, and predicts a disk failure before the drive actually dies.</sub> | |
-
-<div align="center">
-
-<sub>Every one of these runs, has tests, and has been through a security pass. 193 tests across five repositories.</sub>
-
-<sub>Cisco — Modern AI · Cybersecurity · IT Essentials  |  IBM SkillsBuild — Cybersecurity Fundamentals  |  Dubai Future Foundation — One Million Prompters</sub>
-
-**[Portfolio](https://ebinraj2007-cmd.github.io)** · **[LinkedIn](https://www.linkedin.com/in/ebinraj2007)** · `ebinraj2007@gmail.com`
-
-</div>
-
-<img width="100%" src="assets/marquee.svg" alt="" />
-
-<!--
-  SNAKE ANIMATION — currently off so nothing shows as a broken image.
-  To switch it on:
-    1. Actions tab -> "Generate snake animation" -> Run workflow (one time)
-    2. Wait ~30s for it to finish
-    3. Delete this comment wrapper so the <picture> block below goes live
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ebinraj2007-cmd/ebinraj2007-cmd/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ebinraj2007-cmd/ebinraj2007-cmd/output/github-snake.svg" />
-  <img alt="snake eating my contribution graph" src="https://raw.githubusercontent.com/ebinraj2007-cmd/ebinraj2007-cmd/output/github-snake.svg" />
-</picture>
--->
+Cisco: Introduction to Modern AI, Intro to Cybersecurity, IT Essentials, Operating Systems Basics<br>
+IBM SkillsBuild: Cybersecurity Fundamentals<br>
+Dubai Future Foundation: One Million Prompters
