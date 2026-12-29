@@ -10,6 +10,8 @@ I study Information Systems Management at MAHE Dubai, and I learn by building th
 
 ## Websites
 
+<a href="https://ebinraj.me/projects/wavefest.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/wavefest-film-still.webp"><img src="assets/wavefest-film.webp" width="100%" alt="Wave Fest’s home page changing from morning to night, with the party on the yacht showing under the cursor"></picture></a>
+
 <p><a href="https://ebinraj.me/projects/naj.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/naj-dark.svg"><img src="assets/naj-light.svg" width="50%" alt="NAJ Computer Trading: laptop and MacBook repair in Bur Dubai"></picture></a><a href="https://ebinraj.me/projects/wavefest.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wavefest-dark.svg"><img src="assets/wavefest-light.svg" width="50%" alt="Wave Fest: private yacht charters in Dubai"></picture></a><a href="https://ebinraj.me/projects/stem.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stem-dark.svg"><img src="assets/stem-light.svg" width="50%" alt="Stem by Stem: an online flower shop"></picture></a><a href="https://ebinraj.me/projects/muneera.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/muneera-dark.svg"><img src="assets/muneera-light.svg" width="50%" alt="Muneera: a beauty center with online booking"></picture></a></p>
 
 - **[NAJ Computer Trading](https://najcomputer.ae)**, a client. 32 pages, a 3D laptop that opens as you scroll, and first in Google’s web results for “macbook repair meena bazaar bur dubai” (Google UAE, below the map, 29 Dec 2026). I also make their [Reels](https://www.instagram.com/najcomputeruae/).
